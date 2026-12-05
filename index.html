@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f8fa">
+<meta name="description" content="Descarga la aplicación oficial de LA FULL CC para Android.">
+<title>LA FULL CC | Descargar</title>
+<link rel="icon" type="image/png" href="img/fav.ico">
+<style>
+:root{--azul:#35add6;--texto:#20252a;--suave:#737b84;--fondo:#f7f8fa}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr);place-items:center;padding:clamp(16px,5vw,40px);background:var(--fondo);color:var(--texto);font-family:Inter,"Segoe UI",Arial,sans-serif}
+main{width:100%;max-width:390px;text-align:center;overflow-wrap:break-word}
+.logo{display:block;width:auto;height:auto;max-width:min(160px,45vw);max-height:min(160px,25vh);margin:0 auto 18px}
+.marca{margin:0;font-size:clamp(24px,8vw,34px);line-height:1.1;font-weight:850;letter-spacing:-.045em}
+.submarca{margin:8px 0 0;color:var(--suave);font-size:clamp(13px,3.6vw,15px)}
+.separador{width:38px;height:3px;margin:clamp(22px,5vh,38px) auto clamp(18px,4vh,30px);border-radius:99px;background:var(--azul)}
+h1{margin:0;font-size:clamp(20px,6vw,26px);font-weight:700;letter-spacing:-.025em}
+.descripcion{margin:10px 0 25px;color:var(--suave);font-size:14px}
+.boton{display:flex;width:100%;min-height:54px;align-items:center;justify-content:center;gap:10px;padding:12px 16px;border-radius:10px;background:var(--azul);color:white;text-decoration:none;font-size:13px;font-weight:750;letter-spacing:.35px;transition:background .18s ease,transform .18s ease}
+.boton:hover{background:#2699c1;transform:translateY(-1px)}
+.boton:focus-visible{outline:3px solid #a9e2f4;outline-offset:3px}
+.boton svg{width:19px;height:19px;flex-shrink:0}
+.detalle{margin:13px 0 0;color:var(--suave);font-size:12px}
+footer{margin-top:clamp(28px,7vh,56px);color:#9aa1a8;font-size:11px}
+@media(min-width:768px){
+main{max-width:440px}
+.logo{max-width:190px;max-height:min(190px,25vh)}
+.descripcion{font-size:15px}
+.boton{min-height:58px;font-size:14px}
+}
+@media(orientation:landscape) and (max-height:500px){
+body{padding-top:16px;padding-bottom:16px}
+main{max-width:680px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 32px;align-items:center}
+.logo{max-height:35vh;margin-bottom:12px}
+.separador{display:none}
+footer{grid-column:1/-1;margin-top:0}
+}
+@media(prefers-reduced-motion:reduce){.boton{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<img class="logo" src="img/logo.png" alt="Logo de LA FULL CC">
+</header>
+<div class="separador" aria-hidden="true"></div>
+<section aria-labelledby="titulo">
+<h1 id="titulo">Descarga la aplicación</h1>
+<p class="descripcion">Lleva LA FULL CC contigo.</p>
+<a class="boton" href="./app-release.apk" download>
+<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M4 17v3h16v-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+DESCARGAR PARA ANDROID
+</a>
+<p class="detalle">Android · APK · 50 MB</p>
+</section>
+<footer>LA FULL CC © 2026</footer>
+</main>
+</body>
+</html>
