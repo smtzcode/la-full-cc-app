@@ -1,0 +1,8 @@
+PAGINA DE DESCARGA LA FULL CC
+
+1. Copia app-release.apk en esta misma carpeta.
+2. Deben quedar index.html y app-release.apk juntos.
+3. Sube el contenido de esta carpeta a un proyecto Cloudflare Pages.
+
+El boton descarga ./app-release.apk.
+Antes de distribuir actualizaciones, configura y conserva tu firma de lanzamiento Android.
